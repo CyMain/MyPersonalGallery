@@ -1,0 +1,30 @@
+.home-view{
+    min-height: calc(100vh - 10rem);
+    display: grid;
+    place-items: center;
+    text-align: center;
+}
+
+.home-copy{
+    max-width: 42rem;
+}
+
+.view-label{
+    color: var(--accent-color);
+    font-weight: 800;
+    margin-bottom: 0.85rem;
+    text-transform: uppercase;
+}
+
+.home-copy h2{
+    color: var(--heading-text-color);
+    font-size: clamp(2rem, 1.4rem + 3vw, 4rem);
+    line-height: 1;
+    margin-bottom: 1rem;
+}
+
+.home-copy p:last-child{
+    color: var(--muted-text-color);
+    font-size: 1.05rem;
+    line-height: 1.7;
+}

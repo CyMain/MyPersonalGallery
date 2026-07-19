@@ -1,14 +1,75 @@
 .header-container{
-    background: linear-gradient(180deg, rgb(5, 5, 91) 50%, rgba(0, 0, 0, 0)100%);
-    display: flex;
-    justify-content: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(4, 7, 27, 0.94);
+    border-bottom: 1px solid var(--border-color);
+    backdrop-filter: blur(14px);
 }
+
+.header-nav{
+    width: min(1120px, calc(100% - 2rem));
+    margin: 0 auto;
+    min-height: 4.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.header-title{
+    font-size: clamp(1.1rem, 1rem + 1vw, 1.7rem);
+    font-weight: 800;
+    color: var(--heading-text-color);
+}
+
 .header-links-list{
     display: flex;
     flex-direction: row;
-    gap: 2rem;
+    align-items: center;
+    gap: 0.5rem;
     list-style: none;
-    >li{
-    
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.header-link-button{
+    border: 1px solid transparent;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted-text-color);
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+    padding: 0.7rem 1rem;
+    transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.header-link-button:hover,
+.header-link-button:focus-visible{
+    color: var(--heading-text-color);
+    border-color: var(--border-color);
+    outline: none;
+}
+
+.header-link-button.active{
+    background: var(--accent-color);
+    color: #06111f;
+}
+
+@media (max-width: 640px){
+    .header-nav{
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 0.9rem 0;
+    }
+
+    .header-links-list{
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .header-link-button{
+        padding: 0.65rem 0.8rem;
     }
 }

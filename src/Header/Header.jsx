@@ -1,27 +1,39 @@
 import "./Header.css"
 
-const Link = ({link_name}) =>{
+const views = ['Home', 'Gallery', 'Upload']
+
+const Link = ({linkName, isActive, onSelect}) =>{
     return(
-        <>
-            <li>
-                <button>
-                    {link_name}
-                </button>
-            </li>
-        </>
+        <li>
+            <button
+                type="button"
+                className={`header-link-button ${isActive ? 'active' : ''}`}
+                onClick={() => onSelect(linkName)}
+                aria-current={isActive ? 'page' : undefined}
+            >
+                {linkName}
+            </button>
+        </li>
     )
 }
 
-const Header = () => {    
+const Header = ({activeView, onViewChange}) => {
     return(
-        <>
-            <div className="header-container">
+        <header className="header-container">
+            <nav className="header-nav" aria-label="Main navigation">
+                <h1 className="header-title">My Personal Gallery</h1>
                 <ul className="header-links-list">
-                    <Link link_name={"Home"}/>
-                    <Link link_name={"Gallery"}/>
+                    {views.map((view) => (
+                        <Link
+                            key={view}
+                            linkName={view}
+                            isActive={activeView === view}
+                            onSelect={onViewChange}
+                        />
+                    ))}
                 </ul>
-            </div>
-        </>
+            </nav>
+        </header>
     )
 }
 

@@ -1,6 +1,11 @@
 @import url("/src/variables.css");
 
 #root{
+  min-height: 100vh;
   background-color: var(--site-background-color);
   color:var(--default-text-color);
+}
+
+.app-shell{
+  min-height: 100vh;
 }

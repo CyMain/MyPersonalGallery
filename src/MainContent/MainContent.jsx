@@ -1,13 +1,21 @@
 import "./MainContent.css"
-import SSChara from "/CharaIMGs/SSCharaChristmas.jpg"
+import Home from "./Home/Home.jsx"
+import Gallery from "./Gallery/Gallery.jsx"
+import Upload from "./Upload/Upload.jsx"
 
-const MainContent = ()=>{
+const views = {
+    Home,
+    Gallery,
+    Upload,
+}
+
+const MainContent = ({activeView})=>{
+    const ActiveView = views[activeView] || Home
+
     return(
-        <>
-            <h2>This is the Main Content</h2>
-            <p>Look at Chara!!!</p>
-            <img src={SSChara} alt="A picture of storyshift chara in a christmas hat." />
-        </>
+        <main className="main-content">
+            <ActiveView />
+        </main>
     )
 }
 

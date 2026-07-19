@@ -1,4 +1,12 @@
 #root{
     --site-background-color: #000216;
     --default-text-color: #e3e3e3;
+    --heading-text-color: #ffffff;
+    --muted-text-color: #aab3cf;
+    --accent-color: #6ee7b7;
+    --accent-strong-color: #34d399;
+    --surface-color: #081126;
+    --surface-soft-color: #111a32;
+    --border-color: rgba(255, 255, 255, 0.12);
+    --shadow-color: rgba(0, 0, 0, 0.35);
 }
