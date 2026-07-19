@@ -1,0 +1,6 @@
+@import url("/src/variables.css");
+
+#root{
+  background-color: var(--site-background-color);
+  color:var(--default-text-color);
+}

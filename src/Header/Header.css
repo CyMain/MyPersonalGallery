@@ -1,0 +1,14 @@
+.header-container{
+    background: linear-gradient(180deg, rgb(5, 5, 91) 50%, rgba(0, 0, 0, 0)100%);
+    display: flex;
+    justify-content: center;
+}
+.header-links-list{
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    list-style: none;
+    >li{
+    
+    }
+}
