@@ -1,0 +1,39 @@
+this is meant to be a personal gallery web app for myself.
+it would consist of different views which would be navigated through the header.
+The views this app would have include:
+	Home
+	Gallery
+	Upload
+The src folder structure of the app goes like this:
+src:
+|
+|___assets
+|
+|___Header(Component)
+|
+|__MainContent(Component)
+|
+|--App.css
+|--App.jsx
+|--index.css
+|--main.jsx
+|--variables.css(for css variables like colors and what not)
+
+This folder structure must remain the way it is. All further folders must be defined in the MainContent's Component folder. At most, a "utils" folder can be added to the "src" folder structure for any utility functions and what not, if needed.
+
+The main components of this web app are the Header and MainContent components. These combine in App.jsx to interact together fluidly for whatever information they have to pass to each other.
+
+The Header Component consists of Header.jsx and Header.css which will be used in handling the header.
+all sub-components of the header will be created in Header.jsx and the Header will handle the part of the interface that lets the user select which view they would like to go to.(e.g Home, Gallery, Upload)
+Under no circumstances should the Header folder structure change.
+
+
+The MainContent Component is where majority of the site's content sits. It changes it's content depending on which view was selected through the Header Component by the user. Every "view" is a sub-component in the MainContent Component folder and all "sub-components" must have their own folder which will consist of SubComponentName.jsx and SubComponentName.css as a protocol for this project.
+
+The Home Component can be empty for now. Just tells the user to use the Header to navigate to other views(Gallery or Upload)
+
+The Gallery Component is where I the user can view all the pictures i have uploaded. They would pop up in a grid format with the list of photos being in rows and columns. The list view of all the pictures in the gallery view has the list view itself as a sub-component of the Gallery Component. Upon clicking any of the picture item components in the list view, that would open up the Picture View for that Item. The Picture view is another sub-component of the Gallery Component. The Picture view would show the picture that was selected in it's full view, no compression of resolution(the user can select to switch between "full view" of the picture or "compressed view"), the description the user might have added for that picture or if a description for that picture exists at all, more info showing the date the picture was added, and the file name for that picture. Photos from the system's database will be used to populate the list view. For now, this frontend view will just use pictures found in the public folder of the project repository(I don't know how to store descriptions and such there.)
+
+The Upload Component  is where the user can upload a picture and add a description for the photo. The uploaded photo would be added to the database that i will build another time. The upload form would ask for the picture file to upload(any format) and an optional description, then an "UPLOAD" button allows the user to confirm the picture and information upload to the database.
+
+ 
